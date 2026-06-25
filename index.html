@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>المنزل الراقي</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Tahoma,sans-serif;
+}
+
+body{
+    background:#efe2cf;
+    color:#2b1d14;
+    line-height:1.8;
+}
+
+.site-header{
+    background:linear-gradient(135deg,#2b1d14,#5a3825);
+    padding:15px 30px;
+    box-shadow:0 4px 15px rgba(0,0,0,.2);
+}
+
+.header-container{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo-area{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo-img{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    object-fit:cover;
+    background:#fff;
+    padding:3px;
+    box-shadow:0 4px 10px rgba(0,0,0,.25);
+}
+
+.logo{
+    color:#f4d7ad;
+    font-size:28px;
+    font-weight:bold;
+}
+
+.nav-links{
+    display:flex;
+    gap:20px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#d7a86e;
+}
+
+#menu-toggle{
+    display:none;
+}
+
+.menu-icon{
+    display:none;
+    color:white;
+    font-size:32px;
+    cursor:pointer;
+}
+
+.hero{
+    min-height:500px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.video-hero{
+    position:relative;
+    overflow:hidden;
+    background:none;
+}
+
+.hero-video{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:1;
+}
+
+.hero-overlay{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(43,29,20,.55);
+    z-index:2;
+}
+
+.hero-content{
+    position:relative;
+    z-index:3;
+    max-width:700px;
+    padding:20px;
+}
+
+.hero h2{
+    font-size:45px;
+    color:#f4d7ad;
+    margin-bottom:15px;
+}
+
+.hero p{
+    margin-bottom:20px;
+    font-size:18px;
+}
+
+.btn{
+    background:#8b5e3c;
+    color:white;
+    border:none;
+    padding:14px 35px;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+.products{
+    max-width:1200px;
+    margin:60px auto;
+    padding:0 20px;
+}
+
+.products h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.product-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.product-card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 4px 15px rgba(0,0,0,.15);
+}
+
+.product-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.product-card h3{
+    padding:15px;
+}
+
+.product-card p{
+    padding:0 15px 20px;
+}
+
+.site-footer{
+    background:linear-gradient(135deg,#5a3825,#1f140e);
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+    margin-top:50px;
+}
+
+.footer-container{
+    max-width:1000px;
+    margin:auto;
+}
+
+.footer-links{
+    margin:20px 0;
+}
+
+.footer-links a{
+    color:white;
+    text-decoration:none;
+    margin:0 10px;
+}
+
+.footer-links a:hover{
+    color:#d7a86e;
+}
+
+.copy{
+    margin-top:20px;
+}
+
+@media(max-width:768px){
+
+    .header-container{
+        flex-wrap:wrap;
+        gap:15px;
+    }
+
+    .logo-area{
+        flex:1;
+    }
+
+    .menu-icon{
+        display:block;
+    }
+
+    .nav-links{
+        display:none;
+        width:100%;
+        flex-direction:column;
+        text-align:center;
+        background:#3b271a;
+        padding:15px;
+        border-radius:15px;
+        margin-top:15px;
+    }
+
+    #menu-toggle:checked ~ .nav-links{
+        display:flex;
+    }
+
+    .hero h2{
+        font-size:32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div id="header"></div>
+
+<section class="hero video-hero">
+
+    <video autoplay muted loop playsinline class="hero-video">
+        <source src="media/jo.808h.mov" type="video/mp4">
+    </video>
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+        <h2>أهلاً بك في المنزل الراقي</h2>
+        <p>منتجات منزلية راقية بتصاميم عصرية وجودة عالية.</p>
+        <button class="btn">تسوق الآن</button>
+    </div>
+
+</section>
+
+<section class="products">
+    <h2>منتجات مميزة</h2>
+
+    <div class="product-grid">
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc" alt="كنب فاخر">
+            <h3>كنب فاخر</h3>
+            <p>تصميم عصري يناسب جميع المنازل.</p>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4" alt="ديكور منزلي">
+            <h3>ديكور منزلي</h3>
+            <p>لمسات جمالية أنيقة لمنزلك.</p>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36" alt="طاولة خشبية">
+            <h3>طاولة خشبية</h3>
+            <p>جودة عالية وخامات فاخرة.</p>
+        </div>
+
+    </div>
+</section>
+
+<div id="footer"></div>
+
+<script>
+function loadTemplate(id,file){
+    fetch(file)
+    .then(response => response.text())
+    .then(data =>{
+        document.getElementById(id).innerHTML=data;
+    });
+}
+
+loadTemplate("header","header.html");
+loadTemplate("footer","footer.html");
+</script>
+
+</body>
+</html>

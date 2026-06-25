@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تواصل معنا</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Tahoma,sans-serif;
+}
+
+html,
+body{
+    min-height:100%;
+}
+
+body{
+    background:#efe2cf;
+    color:#2b1d14;
+    display:flex;
+    flex-direction:column;
+}
+
+/* الهيدر */
+
+.site-header{
+    background:linear-gradient(135deg,#2b1d14,#5a3825);
+    padding:15px 30px;
+    box-shadow:0 4px 15px rgba(0,0,0,.2);
+}
+
+.header-container{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo-area{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo-img{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    object-fit:cover;
+    background:#fff;
+    padding:3px;
+    box-shadow:0 4px 10px rgba(0,0,0,.25);
+}
+
+.logo{
+    color:#f4d7ad;
+    font-size:28px;
+    font-weight:bold;
+}
+
+.nav-links{
+    display:flex;
+    gap:20px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#d7a86e;
+}
+
+/* صفحة التواصل */
+
+.contact-page{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:60px 20px;
+}
+
+.contact-box{
+    background:white;
+    width:100%;
+    max-width:650px;
+    padding:45px;
+    border-radius:22px;
+    text-align:center;
+    box-shadow:0 5px 25px rgba(0,0,0,.15);
+}
+
+.contact-box h1{
+    color:#5a3825;
+    margin-bottom:20px;
+    font-size:32px;
+}
+
+.contact-box p{
+    margin:12px 0;
+    font-size:18px;
+}
+
+/* الفوتر */
+
+.site-footer{
+    background:linear-gradient(135deg,#5a3825,#1f140e);
+    color:white;
+    text-align:center;
+    padding:35px 20px;
+    width:100%;
+}
+
+.footer-container{
+    max-width:1000px;
+    margin:auto;
+}
+
+.footer-container h2{
+    color:#f4d7ad;
+    margin-bottom:10px;
+}
+
+.footer-links{
+    margin:18px 0;
+}
+
+.footer-links a{
+    color:white;
+    text-decoration:none;
+    margin:0 10px;
+}
+
+.footer-links a:hover{
+    color:#d7a86e;
+}
+
+.copy{
+    margin-top:15px;
+    color:#d6c0a2;
+    font-size:14px;
+}
+
+/* الجوال */
+
+@media(max-width:768px){
+    .header-container{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .logo-img{
+        width:55px;
+        height:55px;
+    }
+
+    .contact-box{
+        padding:30px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div id="header"></div>
+
+<main class="contact-page">
+    <div class="contact-box">
+        <h1>تواصل معنا</h1>
+        <p>يسعدنا استقبال استفساراتكم وطلباتكم.</p>
+        <p>الهاتف: 0500000000</p>
+        <p>البريد الإلكتروني: info@almanzel.com</p>
+    </div>
+</main>
+
+<div id="footer"></div>
+
+<script>
+function loadTemplate(id,file){
+    fetch(file)
+    .then(response => response.text())
+    .then(data =>{
+        document.getElementById(id).innerHTML=data;
+    });
+}
+
+loadTemplate("header","header.html");
+loadTemplate("footer","footer.html");
+</script>
+
+</body>
+</html>
